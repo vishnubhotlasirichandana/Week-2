@@ -1,0 +1,5 @@
+mean   : 5.0
+median : 5.0
+var (population): 5.0
+var (sample)    : 6.666666666666667
+dot([1,2,3],[4,5,6]) = 32
